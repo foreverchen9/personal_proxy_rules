@@ -1,15 +1,21 @@
 # Apple Intelligence / Siri 代理规则
-# 仅代理 AI 相关，不影响普通 iCloud 服务
+# 参考: https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/AppleIntelligence.list
 
-# Apple Private Relay (AI 请求中继)
-DOMAIN,apple-relay.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
+# Apple Private Relay / Private Cloud Compute (AI 请求中继)
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,cp4.cloudflare.com
 
-# Siri 核心语义解析
-DOMAIN,guzzoni.apple.com
+# Siri 核心服务与搜索
+DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,api-siri-prod.apple.com
 
 # 地图/位置 (Siri 依赖)
-DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+
+# iCloud 网关 (Apple Intelligence 依赖)
+DOMAIN-SUFFIX,gateway.icloud.com
