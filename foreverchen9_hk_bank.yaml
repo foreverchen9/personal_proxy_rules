@@ -59,7 +59,6 @@ payload:
   - DOMAIN-SUFFIX,cib.com.cn
   - DOMAIN-SUFFIX,cib.cn
   - DOMAIN-SUFFIX,cib.com
-  - DOMAIN-KEYWORD,cib
   
   # 新加坡华侨银行 OCBC
   - DOMAIN-SUFFIX,ocbc.com

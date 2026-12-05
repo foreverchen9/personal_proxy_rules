@@ -17,6 +17,3 @@ payload:
 
   # 地图/位置 (Siri 依赖)
   - DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
-
-  # iCloud 网关 (Apple Intelligence 依赖)
-  - DOMAIN-SUFFIX,gateway.icloud.com
