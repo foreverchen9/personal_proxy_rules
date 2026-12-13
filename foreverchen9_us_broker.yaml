@@ -3,23 +3,35 @@
 
 payload:
 
-  # Interactive Brokers / IBKR (暂时注释)
-  # - DOMAIN-SUFFIX,interactivebrokers.com
-  # - DOMAIN-SUFFIX,interactivebrokers.com.hk
-  # - DOMAIN-SUFFIX,interactivebrokers.hk
-  # - DOMAIN-SUFFIX,interactivebrokers.com.sg
-  # - DOMAIN-SUFFIX,interactivebrokers.co.uk
-  # - DOMAIN-SUFFIX,interactivebrokers.ie
-  # - DOMAIN-SUFFIX,interactivebrokers.eu
-  # - DOMAIN-SUFFIX,ibkr.com
-  # - DOMAIN-SUFFIX,ibkr.com.sg
-  # - DOMAIN-SUFFIX,ibkrcampus.com
-  # - DOMAIN-SUFFIX,ibkrguides.com
-  # - DOMAIN-SUFFIX,ibkram.com
-  # - DOMAIN-SUFFIX,clientam.com
-  # - DOMAIN-SUFFIX,portfolioanalyst.com
-  # - DOMAIN-KEYWORD,interactivebrokers
-  # - DOMAIN-KEYWORD,ibkr
+  # Interactive Brokers / IBKR
+  - DOMAIN-SUFFIX,interactivebrokers.com
+  - DOMAIN-SUFFIX,interactivebrokers.com.hk
+  - DOMAIN-SUFFIX,interactivebrokers.hk
+  - DOMAIN-SUFFIX,interactivebrokers.com.sg
+  - DOMAIN-SUFFIX,interactivebrokers.co.uk
+  - DOMAIN-SUFFIX,interactivebrokers.ca
+  - DOMAIN-SUFFIX,interactivebrokers.ie
+  - DOMAIN-SUFFIX,interactivebrokers.eu
+  - DOMAIN-SUFFIX,interactivebrokers.com.au
+  - DOMAIN-SUFFIX,interactivebrokers.co.jp
+  - DOMAIN-SUFFIX,interactivebrokers.co.in
+  - DOMAIN-SUFFIX,ibkr.com
+  - DOMAIN-SUFFIX,ibkr.com.hk
+  - DOMAIN-SUFFIX,ibkr.com.sg
+  - DOMAIN-SUFFIX,ibkr.co.uk
+  - DOMAIN-SUFFIX,ibkr.ca
+  - DOMAIN-SUFFIX,ibkr.ie
+  - DOMAIN-SUFFIX,ibkr.eu
+  - DOMAIN-SUFFIX,ibkr.com.au
+  - DOMAIN-SUFFIX,ibkr.co.in
+  - DOMAIN-SUFFIX,ibllc.com
+  - DOMAIN-SUFFIX,ibkrcampus.com
+  - DOMAIN-SUFFIX,ibkrguides.com
+  - DOMAIN-SUFFIX,ibkram.com
+  - DOMAIN-SUFFIX,clientam.com
+  - DOMAIN-SUFFIX,portfolioanalyst.com
+  - DOMAIN-KEYWORD,interactivebrokers
+  - DOMAIN-KEYWORD,ibkr
 
   # 嘉信证券 / Charles Schwab / thinkorswim
   - DOMAIN-SUFFIX,schwab.com
@@ -27,23 +39,35 @@ payload:
   - DOMAIN-SUFFIX,schwab.com.sg
   - DOMAIN-SUFFIX,schwab.co.uk
   - DOMAIN-SUFFIX,charlesschwab.com
+  - DOMAIN-SUFFIX,aboutschwab.com
+  - DOMAIN-SUFFIX,schwabassetmanagement.com
+  - DOMAIN-SUFFIX,schwabplan.com
+  - DOMAIN-SUFFIX,schwabapi.com
   - DOMAIN-SUFFIX,schwabcdn.com
   - DOMAIN-SUFFIX,schwabnetwork.com
   - DOMAIN-SUFFIX,thinkorswim.com
   - DOMAIN-SUFFIX,tdameritrade.com
   - DOMAIN-SUFFIX,ameritrade.com
+  - DOMAIN-SUFFIX,vip.symantec.com
   - DOMAIN-KEYWORD,schwab
   - DOMAIN-KEYWORD,thinkorswim
 
   # BBAE
   - DOMAIN-SUFFIX,bbae.com
+  - DOMAIN-SUFFIX,bbaepro.com
+  - DOMAIN-SUFFIX,mybbae.com
   - DOMAIN-SUFFIX,bbaecache.com
+  - DOMAIN-SUFFIX,redbridgesecurities.com
   - DOMAIN-KEYWORD,bbae
 
   # Firstrade
   - DOMAIN-SUFFIX,firstrade.com
   - DOMAIN-SUFFIX,firstrade.us
   - DOMAIN-SUFFIX,firstrade.net
+  - DOMAIN-SUFFIX,ftinvest.com
   - DOMAIN-SUFFIX,firsttrade.com
   - DOMAIN-SUFFIX,first-trade.com
   - DOMAIN-KEYWORD,firstrade
+
+  # 美股券商底层清算与税表托管 (BBAE / Firstrade 等共用 Apex Clearing)
+  - DOMAIN-SUFFIX,apexclearing.com
