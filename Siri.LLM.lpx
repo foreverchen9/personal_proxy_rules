@@ -6,7 +6,7 @@
 #!loon_version=3.5.1(978)
 #!homepage=https://github.com/SirilLM/siri-llm
 #!icon=https://raw.githubusercontent.com/SirilLM/siri-llm/main/icons/siri-llm.png
-#!date=2026-12-18 08:58:19
+#!date=2026-12-18 09:04:23
 
 [Argument]
 # Provider = select,"grok","claude","openai","gemini","deepseek","relay",tag=[对话] 现在用哪一家,desc=grok: Grok（xAI）；claude: Claude（Anthropic）；openai: ChatGPT（OpenAI）；gemini: Gemini（Google）；deepseek: DeepSeek；relay: 普通中转（OpenAI 兼容）；想换一家，只改这一项。
@@ -18,7 +18,7 @@ Provider = select,"gemini",tag=[对话] 现在用哪一家,desc=gemini: Gemini�
 # OpenAIKey = input,"",tag=[ChatGPT] 密钥,desc=在官方开发者平台创建，网页版的订阅登录不能用。
 # OpenAIModel = input,"gpt-6-luna",tag=[ChatGPT] 模型名称,desc=改成你的账号能用的模型。
 GeminiKey = input,"",tag=[Gemini] 密钥,desc=在官方开发者平台创建，网页版的订阅登录不能用。
-GeminiModel = input,"gemini-3.5-flash-lite",tag=[Gemini] 模型名称,desc=改成你的账号能用的模型。
+GeminiModel = input,"gemini-4-neon",tag=[Gemini] 模型名称,desc=改成你的账号能用的模型。
 # DeepSeekKey = input,"",tag=[DeepSeek] 密钥,desc=在官方开发者平台创建，网页版的订阅登录不能用。
 # DeepSeekModel = input,"deepseek-flash",tag=[DeepSeek] 模型名称,desc=改成你的账号能用的模型。
 # RelayURL = input,"",tag=[中转] 地址,desc=写到 /v1 为止，例如 https://example.com/v1。只写域名时会自动补上 /v1。
